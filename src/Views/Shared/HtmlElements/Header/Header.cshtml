@@ -17,7 +17,10 @@
     <header class="smbc-header" role="banner" data-module="govuk-header">
         <div class="smbc-header__container govuk-width-container">
             <div class="govuk-header__logo">
-                <a href="https://www.stockport.gov.uk/" class="govuk-header__link smbc-header__link--homepage">STOCKPORT.GOV.UK</a>
+                <a href="https://www.stockport.gov.uk/" class="govuk-header__link smbc-header__link--homepage">
+
+                    <img src="https://github.com/Chilejon/UpDown/blob/master/jasps.jpg?raw=true" alt="Stockport Council" width="200px">
+                </a>
             </div>
             <div class="govuk-header__content">
                 @if (!isError)
@@ -29,4 +32,18 @@
             
         </div>
     </header>
+    <style>
+        .smbc-header {
+            background: #0758a7;
+        }
+
+            .smbc-header .smbc-header__container {
+                border-bottom: 10px solid #f0770f;
+            }
+
+        .govuk-button {
+            background: #0758a7;
+        }
+
+</style>
 }
