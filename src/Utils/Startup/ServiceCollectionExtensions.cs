@@ -236,6 +236,7 @@ public static class ServiceCollectionExtensions
     {
         services.AddSingleton<IStreetProvider, FakeStreetProvider>();
         services.AddSingleton<IStreetProvider, ServiceStreetProvider>();
+        services.AddSingleton<IStreetProvider, CRMStreetProvider>();
 
         return services;
     }
