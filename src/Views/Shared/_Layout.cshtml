@@ -47,6 +47,11 @@
 
     <partial name="Header"/>
 
+    @if (!Model.Embeddable)
+    {
+        <partial name="ServiceNavigation"/>
+    }
+
     <div class="govuk-width-container @(Model.Embeddable ? "smbc-container-embeddable" : string.Empty)">
 
         @if (!string.IsNullOrEmpty(feedbackPhase))

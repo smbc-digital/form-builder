@@ -1,0 +1,16 @@
+@{
+    var isError = ViewData.Any(_ => _.Key.Equals("IsError"))
+        ? (bool)ViewData["IsError"]
+        : false;
+}
+
+<section aria-label="Service information" class="smbc-service-navigation" data-module="govuk-service-navigation">
+    <div class="govuk-width-container smbc-service-navigation__container">
+        @if (!isError && !string.IsNullOrWhiteSpace((string)Model?.FormName))
+        {
+            <div class="govuk-service-navigation__container">
+                <span class="govuk-service-navigation__service-name">@Model.FormName</span>
+            </div>
+        }
+    </div>
+</section>

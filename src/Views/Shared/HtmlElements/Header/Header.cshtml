@@ -1,12 +1,4 @@
 ﻿@{
-    var isError = ViewData.Any(_ => _.Key.Equals("IsError"))
-        ? (bool)ViewData["IsError"] 
-        : false;
-        
-    var startPageUrl = string.IsNullOrWhiteSpace(Model?.StartPageUrl) 
-        ? string.Empty 
-        : Model.StartPageUrl;
-    
     var embeddable = Model is null 
         ? false 
         : Model.Embeddable;
@@ -19,14 +11,9 @@
             <div class="govuk-header__logo">
                 <a href="https://www.stockport.gov.uk/" class="govuk-header__link smbc-header__link--homepage">STOCKPORT.GOV.UK</a>
             </div>
-            <div class="govuk-header__content">
-                @if (!isError)
-                {
-                    <p class="smbc-body govuk-!-font-size-24 smbc-!-font-color-white govuk-!-font-weight-bold govuk-grid-column-two-thirds govuk-!-padding-0 govuk-!-margin-bottom-2">@Model.FormName</p>
-                }
+            <div class="govuk-header__content smbc-header__content">
                 <partial name="ReciteMe" />
             </div>
-            
         </div>
     </header>
 }
